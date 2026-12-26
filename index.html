@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07152d">
+  <meta name="description" content="بطاقة TS-GSM Technologie Centre DZ Pro للتكوين في صيانة الهواتف والذكاء الاصطناعي.">
+  <title>TS-GSM Technologie Centre DZ Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#07152d;--navy2:#102b55;--blue:#2563eb;--cyan:#10bde5;--orange:#f59e0b;--ink:#15233b;--muted:#64748b;--line:#e6ebf2;--surface:#fff;--soft:#f6f8fc;--success:#0d9b6c}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;background:#eef3f9;color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.65}
+    body::before{content:"";position:fixed;inset:0 0 auto;height:360px;background:radial-gradient(circle at 15% 20%,rgba(16,189,229,.3),transparent 35%),linear-gradient(135deg,var(--navy),var(--navy2));z-index:-1}
+    button,a{font:inherit}
+    button{cursor:pointer}
+    :focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:3px}
+    .shell{width:min(100% - 24px,500px);margin:26px auto;padding-bottom:24px}
+    .card{overflow:hidden;background:rgba(255,255,255,.98);border:1px solid rgba(255,255,255,.75);border-radius:30px;box-shadow:0 24px 70px rgba(7,21,45,.2)}
+    .hero{position:relative;padding:30px 24px 25px;text-align:center;background:linear-gradient(160deg,#fff 20%,#f4f8ff);border-bottom:1px solid var(--line)}
+    .hero::after{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--orange))}
+    .logos{display:flex;justify-content:center;align-items:center;margin-bottom:18px}
+    .logo{width:94px;height:94px;object-fit:cover;border-radius:50%;background:#fff;border:4px solid #fff;box-shadow:0 7px 24px rgba(15,41,78,.15)}
+    .logo+ .logo{margin-right:-12px}
+    .eyebrow{display:inline-flex;align-items:center;gap:7px;margin:0 0 8px;color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.04em}
+    .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(16,189,229,.12)}
+    h1{margin:0;color:var(--navy);font-size:clamp(1.45rem,6vw,1.85rem);line-height:1.35;font-weight:800}
+    .subtitle{max-width:390px;margin:10px auto 0;color:var(--muted);font-size:.92rem;font-weight:600}
+    .body{padding:22px}
+    .actions{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-bottom:25px}
+    .btn{--mouse-x:50%;--mouse-y:50%;position:relative;isolation:isolate;overflow:hidden;min-height:51px;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:15px;background:#fff;color:var(--ink);text-decoration:none;font-size:.88rem;font-weight:800;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .btn::before,.course::before{content:"";position:absolute;z-index:0;pointer-events:none;width:150px;height:150px;right:calc(var(--mouse-x) - 75px);top:calc(var(--mouse-y) - 75px);border-radius:50%;background:radial-gradient(circle,rgba(77,211,255,.42) 0%,rgba(37,99,235,.16) 34%,transparent 70%);filter:blur(3px);opacity:0;transform:scale(.35);transition:opacity .25s ease,transform .35s cubic-bezier(.2,.8,.2,1)}
+    .btn>* ,.course>*{position:relative;z-index:1}
+    .btn:hover{transform:translateY(-3px);border-color:rgba(37,99,235,.55);box-shadow:0 12px 28px rgba(15,41,78,.14),0 0 0 1px rgba(77,211,255,.14)}
+    .btn:hover::before,.course:hover::before{opacity:1;transform:scale(1)}
+    .btn-primary{color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--blue),#1749bd);box-shadow:0 10px 22px rgba(37,99,235,.25)}
+    .btn-accent{color:#fff;border-color:transparent;background:linear-gradient(135deg,#f7aa14,#dc7b06);box-shadow:0 10px 22px rgba(245,158,11,.2)}
+    .section{margin-top:24px}
+    .section-title{display:flex;align-items:end;justify-content:space-between;margin:0 2px 11px}
+    .section-title h2{margin:0;color:var(--navy);font-size:1.02rem}
+    .section-title span{color:#94a3b8;font-size:.72rem;font-weight:700}
+    .courses{display:grid;gap:9px}
+    .course{--mouse-x:50%;--mouse-y:50%;position:relative;isolation:isolate;overflow:hidden;width:100%;display:grid;grid-template-columns:43px 1fr auto;align-items:center;gap:12px;padding:13px;text-align:right;border:1px solid var(--line);border-radius:16px;background:var(--soft);color:var(--ink);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,background .25s ease}
+    .course:hover{background:#fff;border-color:#80b9ef;transform:translateX(-3px) scale(1.008);box-shadow:0 10px 25px rgba(37,99,235,.12),0 0 18px rgba(16,189,229,.08)}
+    .course-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:#e8f0ff;font-size:1.2rem}
+    .course:nth-child(2) .course-icon{background:#fff1d8}.course:nth-child(3) .course-icon{background:#dff8fc}
+    .course strong{display:block;font-size:.87rem}.course small{display:block;color:var(--muted);font-size:.72rem;font-weight:600}.arrow{color:#9aabc2;font-size:1.2rem}
+    .contact-grid,.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+    .contact{justify-content:flex-start;padding-inline:15px;background:#fff}.contact.call{color:var(--success)}.contact.whatsapp{color:#149b54}.contact.map{grid-column:1/-1;color:#c7690a}
+    .social-grid{grid-template-columns:repeat(3,1fr)}
+    .social{min-height:45px;padding:9px 5px;font-size:.76rem;background:var(--soft)}
+    .utility{display:grid;grid-template-columns:1fr;gap:9px;margin-top:24px;padding-top:20px;border-top:1px dashed #cbd5e1}
+    .utility .btn:first-child{background:var(--navy);color:#fff;border:0}
+    .qr-btn{justify-content:flex-start;min-height:82px;padding:8px 12px;color:var(--navy);border:1px solid #cbd8e9;background:linear-gradient(135deg,#fff,#f2f7ff);text-align:right}
+    .qr-thumb{width:64px;height:64px;flex:0 0 64px;object-fit:contain;padding:3px;border-radius:10px;background:#fff;border:1px solid #d5deea;box-shadow:0 4px 12px rgba(7,21,45,.1)}
+    .qr-label{display:flex;flex-direction:column;align-items:flex-start;line-height:1.45}
+    .qr-label strong{font-size:.91rem}.qr-label small{color:var(--muted);font-size:.71rem;font-weight:700}
+    footer{text-align:center;padding:18px 10px 20px;color:#94a3b8;font-size:.72rem;font-weight:700}
+    .modal{position:fixed;inset:0;z-index:20;display:none;align-items:flex-end;justify-content:center;padding:16px;background:rgba(4,12,28,.7);backdrop-filter:blur(5px)}
+    .modal.open{display:flex;animation:fade .18s ease}
+    .dialog{width:min(100%,500px);max-height:88vh;overflow:auto;padding:24px;background:#fff;border-radius:24px;box-shadow:0 24px 70px rgba(0,0,0,.3);animation:rise .22s ease}
+    .dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+    .dialog h3{margin:0;color:var(--navy);font-size:1.06rem}.dialog h4{margin:18px 0 5px;color:var(--blue);font-size:.9rem}.dialog p,.dialog li{color:#516078;font-size:.86rem}.dialog ul{margin:6px 0;padding-right:20px}
+    .x{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;background:#f1f5f9;color:#53627a;font-size:1.2rem}
+    .note{margin-top:15px;padding:12px;border:1px solid #b9ead7;border-radius:12px;background:#edfbf5;color:#126c4e;text-align:center;font-size:.82rem;font-weight:800}
+    .contact-number{display:inline-block;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .modal-actions{display:grid;gap:9px;margin-top:20px}.modal-actions .btn{width:100%}
+    .qr-image{display:block;width:210px;max-width:100%;height:auto;margin:8px auto;border:8px solid #f1f5f9;border-radius:18px}.qr-url{text-align:center;direction:ltr;word-break:break-all}
+    @keyframes fade{from{opacity:0}to{opacity:1}}@keyframes rise{from{transform:translateY(20px);opacity:.7}to{transform:none;opacity:1}}
+    @media(min-width:600px){.modal{align-items:center}.shell{margin-block:36px}.body{padding:25px 28px}}
+    @media(max-width:380px){.actions{grid-template-columns:1fr}.social-grid{grid-template-columns:1fr 1fr}.logo{width:82px;height:82px}}
+    @media(hover:none){.btn::before,.course::before{display:none}.btn:hover,.course:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.btn::before,.course::before{display:none}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <article class="card">
+      <header class="hero">
+        <div class="logos"><img class="logo" src="center-logo.png" alt="شعار مركز TS-GSM"><img class="logo" src="prof-logo.png" alt="الأستاذ صلاح الدين"></div>
+        <p class="eyebrow">تكوين احترافي • الجزائر</p>
+        <h1>TS-GSM TECHNOLOGIE<br>CENTRE DZ PRO</h1>
+        <p class="subtitle">خبرة ميدانية في صيانة الهواتف، الإعلام الآلي والذكاء الاصطناعي — من الأساسيات إلى الاحتراف.</p>
+      </header>
+
+      <div class="body">
+        <div class="actions">
+          <a class="btn btn-primary" href="https://inscription.ts-gsm.dz/" target="_blank" rel="noopener">✍️ سجّل في الدورات</a>
+          <a class="btn btn-accent" href="https://ts-gsm.dz/" target="_blank" rel="noopener">🌐 الموقع الرسمي</a>
+        </div>
+
+        <section class="section" aria-labelledby="courses-title">
+          <div class="section-title"><h2 id="courses-title">اكتشف دوراتنا</h2><span>اضغط للتفاصيل</span></div>
+          <div class="courses">
+            <button class="course" data-modal="about"><span class="course-icon">ℹ️</span><span><strong>من نحن؟ ولماذا تختارنا؟</strong><small>الخبرة، منهج التكوين والدعم</small></span><span class="arrow">‹</span></button>
+            <button class="course" data-modal="repair"><span class="course-icon">🛠️</span><span><strong>صيانة الهواتف</strong><small>هاردوير، سوفتوير ودورات مكثفة</small></span><span class="arrow">‹</span></button>
+            <button class="course" data-modal="ai"><span class="course-icon">🤖</span><span><strong>الذكاء الاصطناعي</strong><small>أدوات AI، المحتوى والبرمجة</small></span><span class="arrow">‹</span></button>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="contact-title">
+          <div class="section-title"><h2 id="contact-title">تواصل معنا</h2><span>نجيبك مباشرة</span></div>
+          <div class="contact-grid">
+            <a class="btn contact call" href="tel:+213797099620">📞 أ. صلاح الدين</a>
+            <a class="btn contact call" href="tel:+213552350275">☎️ الإدارة</a>
+            <a class="btn contact whatsapp" href="https://wa.me/213797099620" target="_blank" rel="noopener">💬 واتساب</a>
+            <a class="btn contact" href="https://t.me/TSGSM89" target="_blank" rel="noopener">✈️ تيليجرام</a>
+            <a class="btn contact map" href="https://maps.app.goo.gl/PsMK278hDh1UTGJw7" target="_blank" rel="noopener">📍 افتح موقع المركز على الخريطة</a>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="social-title">
+          <div class="section-title"><h2 id="social-title">تابعنا</h2><span>آخر الأخبار والدروس</span></div>
+          <div class="social-grid">
+            <a class="btn social" href="https://www.facebook.com/share/16dfB8DsA6/" target="_blank" rel="noopener">فيسبوك</a>
+            <a class="btn social" href="https://youtube.com/@tsgsm?si=MKvT4dY8fv3Suk1D" target="_blank" rel="noopener">يوتيوب</a>
+            <a class="btn social" href="https://www.instagram.com/ts_gsm/profilecard/?igsh=MXUxMnNmazlhbXJheg==" target="_blank" rel="noopener">إنستغرام</a>
+            <a class="btn social" href="https://www.tiktok.com/@tsgsmtechnologie?_r=1&_t=ZS-93OB5YLF2RN" target="_blank" rel="noopener">تيك توك</a>
+            <a class="btn social" href="https://ts-gsm.dz/TS-GSM%20SCHOOL/store/index.php" target="_blank" rel="noopener">المتجر</a>
+            <a class="btn social" href="https://www.facebook.com/share/19QgDx15ce/" target="_blank" rel="noopener">صفحة المتجر</a>
+          </div>
+        </section>
+
+        <div class="utility">
+          <button class="btn" data-modal="contact">👤 حفظ جهة الاتصال</button>
+          <button class="btn qr-btn" data-modal="qr" aria-label="عرض رمز QR ومشاركته">
+            <img class="qr-thumb" src="https://quickchart.io/qr?text=https%3A%2F%2Fts-gsm-2.vercel.app&size=160&margin=1" alt="رمز QR فعلي لفتح بطاقة TS-GSM" width="64" height="64">
+            <span class="qr-label"><strong>رمز QR الخاص بالبطاقة</strong><small>امسحه بالكاميرا أو اضغط لتكبيره</small></span>
+          </button>
+        </div>
+      </div>
+      <footer>© 2026 TS-GSM TECHNOLOGIE CENTRE DZ PRO</footer>
+    </article>
+  </main>
+
+  <div class="modal" id="about" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <div class="dialog"><div class="dialog-head"><h3 id="about-title">من نحن؟ ولماذا تختارنا؟</h3><button class="x" data-close aria-label="إغلاق">×</button></div>
+      <p><strong>هل تطمح إلى الاحتراف؟</strong> يضعك مركز TS-GSM على الطريق الصحيح بتكوين يجمع بين الأساس النظري والتطبيق الحقيقي.</p>
+      <h4>الإشراف والخبرة</h4><p>بإشراف الأستاذ <strong>صلاح الدين بن لخضر</strong>، بخبرة تزيد عن 17 سنة في الميدان و11 سنة في التدريب.</p>
+      <h4>ما الذي يميزنا؟</h4><ul><li>تكوين نظري وتطبيق عملي شامل.</li><li>مجموعات محدودة وتجهيزات احترافية.</li><li>دعم مستمر بعد الدورة.</li><li>شهادة معتمدة.</li></ul>
+      <div class="note">🎁 اشتراك أونلاين مدى الحياة ضمن العرض.</div>
+      <div class="modal-actions"><a class="btn btn-primary" href="https://ts-gsm.dz/" target="_blank" rel="noopener">المزيد على الموقع</a></div>
+    </div>
+  </div>
+
+  <div class="modal" id="repair" role="dialog" aria-modal="true" aria-labelledby="repair-title">
+    <div class="dialog"><div class="dialog-head"><h3 id="repair-title">دورات صيانة الهواتف</h3><button class="x" data-close aria-label="إغلاق">×</button></div>
+      <h4>هاردوير — أسبوع</h4><p>تشخيص، ميكروسكوب ومخططات. 35,000 دج شاملة الإقامة.</p>
+      <h4>سوفتوير — أسبوع</h4><p>برمجة، فك الشفرات واسترجاع البيانات. 35,000 دج شاملة الإقامة.</p>
+      <h4>دورة مكثفة — 10 أيام</h4><p>هاردوير وسوفتوير معًا. 50,000 دج شاملة الإقامة.</p>
+      <h4>الدورة الكاملة — شهر</h4><p>من الصفر إلى الاحتراف. 50,000 دج من دون إقامة.</p>
+      <div class="modal-actions"><a class="btn btn-primary" href="https://inscription.ts-gsm.dz/" target="_blank" rel="noopener">التسجيل الآن</a></div>
+    </div>
+  </div>
+
+  <div class="modal" id="ai" role="dialog" aria-modal="true" aria-labelledby="ai-title">
+    <div class="dialog"><div class="dialog-head"><h3 id="ai-title">دورة الذكاء الاصطناعي</h3><button class="x" data-close aria-label="إغلاق">×</button></div>
+      <p>دورة عملية تساعدك على توظيف الذكاء الاصطناعي في مشروعك وعملك اليومي.</p>
+      <h4>المحاور</h4><ul><li>أدوات الذكاء الاصطناعي وصناعة المحتوى.</li><li>تصميم المواقع وأساسيات Python.</li></ul>
+      <h4>الشرط</h4><p>إجادة استخدام الحاسوب.</p><div class="note">تأطير أسبوعي + اشتراك أونلاين لمدة سنة كاملة.</div>
+      <div class="modal-actions"><a class="btn btn-primary" href="https://inscription.ts-gsm.dz/" target="_blank" rel="noopener">التسجيل الآن</a></div>
+    </div>
+  </div>
+
+  <div class="modal" id="contact" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="dialog"><div class="dialog-head"><h3 id="contact-modal-title">حفظ جهة الاتصال</h3><button class="x" data-close aria-label="إغلاق">×</button></div>
+      <p>سيتم حفظ اسم المركز ورقمي الهاتف والموقع الإلكتروني في جهات اتصال هاتفك.</p>
+      <div class="note">أ. صلاح الدين — <bdi class="contact-number">0797 09 96 20</bdi><br>الإدارة — <bdi class="contact-number">0540 15 48 34</bdi></div>
+      <div class="modal-actions"><button class="btn btn-primary" id="save-contact">تأكيد وحفظ الآن</button></div>
+    </div>
+  </div>
+
+  <div class="modal" id="qr" role="dialog" aria-modal="true" aria-labelledby="qr-title">
+    <div class="dialog"><div class="dialog-head"><h3 id="qr-title">امسح الرمز لفتح البطاقة</h3><button class="x" data-close aria-label="إغلاق">×</button></div>
+      <img class="qr-image" src="https://quickchart.io/qr?text=https%3A%2F%2Fts-gsm-2.vercel.app&size=300&margin=2" alt="رمز QR لرابط بطاقة TS-GSM" width="210" height="210">
+      <p class="qr-url">https://ts-gsm-2.vercel.app</p>
+    </div>
+  </div>
+
+  <script>
+    let lastFocus;
+    function openModal(id){const modal=document.getElementById(id);if(!modal)return;lastFocus=document.activeElement;modal.classList.add('open');document.body.style.overflow='hidden';modal.querySelector('button,a')?.focus()}
+    function closeModal(modal){modal.classList.remove('open');document.body.style.overflow='';lastFocus?.focus()}
+    document.addEventListener('click',e=>{const opener=e.target.closest('[data-modal]');if(opener)openModal(opener.dataset.modal);if(e.target.matches('[data-close]'))closeModal(e.target.closest('.modal'));if(e.target.classList.contains('modal'))closeModal(e.target)});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){const modal=document.querySelector('.modal.open');if(modal)closeModal(modal)}});
+    if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+      document.querySelectorAll('.btn,.course').forEach(field=>{
+        field.addEventListener('pointermove',event=>{
+          const rect=field.getBoundingClientRect();
+          field.style.setProperty('--mouse-x',`${event.clientX-rect.left}px`);
+          field.style.setProperty('--mouse-y',`${event.clientY-rect.top}px`);
+        });
+        field.addEventListener('pointerleave',()=>{
+          field.style.setProperty('--mouse-x','50%');
+          field.style.setProperty('--mouse-y','50%');
+        });
+      });
+    }
+    document.getElementById('save-contact').addEventListener('click',()=>{const data=['BEGIN:VCARD','VERSION:3.0','FN:Salah Eddine (TS-GSM)','N:Ben Lakhdar;Salah Eddine;;;','ORG:TS-GSM TECHNOLOGIE CENTRE DZ PRO','TEL;TYPE=CELL:+213797099620','TEL;TYPE=WORK:+213540154834','URL:https://ts-gsm.dz','EMAIL:contact@ts-gsm.dz','NOTE:Map: https://maps.app.goo.gl/PsMK278hDh1UTGJw7','END:VCARD'].join('\r\n');const blob=new Blob([data],{type:'text/vcard;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='TS-GSM.vcf';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);closeModal(document.getElementById('contact'))});
+  </script>
+</body>
+</html>
